@@ -388,7 +388,7 @@ These are website response-time measurements, not TCP/UDP throughput measurement
 ## 14. Project Links
 
 **GitHub Repository:**  
-https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System
+https://github.com/simranchhetri03/Cloud-Computing-Network-Protocol-System-Project
 
 **Deployed Web Application:**  
 http://16.178.83.139:8000
