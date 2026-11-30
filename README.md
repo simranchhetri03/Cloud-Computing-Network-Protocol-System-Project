@@ -4,7 +4,7 @@ A Python-based network communication and testing platform that implements TCP an
 
 **Live Application:** http://16.178.83.139:8000
 
-**GitHub Repository:** https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System
+**GitHub Repository:** https://github.com/simranchhetri03/Cloud-Computing-Network-Protocol-System-Project
 
 ---
 
